@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="BancaDigital.API/BancaDigital.API.csproj" />
+  <Project Path="BancaDigital.Application/BancaDigital.Application.csproj" />
+  <Project Path="BancaDigital.Domain/BancaDigital.Domain.csproj" />
+  <Project Path="BancaDigital.Infrastructure/BancaDigital.Infrastructure.csproj" />
+  <Project Path="BancaDigital.Tests/BancaDigital.Tests.csproj" Id="c671889d-5493-48a7-b483-7fefec3fdc10" />
+</Solution>
